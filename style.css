@@ -1,0 +1,53 @@
+.container{
+    border:2px solid black;
+    height: 400px;
+    text-align: center;
+    width: 600px;
+    justify-content: center;
+    background-image: linear-gradient(to bottom ,skyblue, pink ,white); 
+    margin-left: 280px;   
+}
+
+
+#btns{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    
+}
+
+
+#btn1{
+    background-color: rgb(51, 218, 51);
+    border:none;
+    color:white;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 5px;
+
+}
+#delete{
+    background-color: rgb(177, 26, 26);
+    border:none;
+    color:white;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 5px;
+
+}
+
+.taskwindow{
+    border: 2px solid black ;
+    height: 220px;
+
+}
+
+
+
+
+
+
+
+
+
+
